@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/general-villegas/acts",
+ "path": "argentina/buenos-aires/general-villegas/acts",
+ "acts": 253,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de General Villegas (SIBOM)",
+ "name": "General Villegas",
+ "code": "AR-B-GENERAL-VILLEGAS",
+ "language": "es",
+ "coverage": "253 acts, 253 dated versions from 2017-09-01 to 2026-04-16; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2017-09-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de General Villegas (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
